@@ -1,14 +1,14 @@
 # Richard Walker Jr.
 
-### Software Engineer | Army Veteran
+### AI Engineer | M.S Computer Science | Secret Clearance | Army Veteran
 
 I am a software engineer that builds data-driven, automated solutions for small and mid-sized businesses. My work helps teams reduce manual effort, cut costs, and make better use of their data.
 
 #### 🛠️ What I Build
+- **AI automation:** workflows that replace manual, repetitive tasks
+- **APIs:** FastAPI/Django backends that connect tools and systems
 - **Web scraping pipelines:** reliable data collection from messy sources
 - **Data enrichment:** turning raw lists into usable, structured records
-- **APIs:** FastAPI/Django backends that connect tools and systems
-- **AI automation:** workflows that replace manual, repetitive tasks
 
 #### 💻 Tech Stack
 - **Language:** Python
@@ -17,6 +17,7 @@ I am a software engineer that builds data-driven, automated solutions for small 
 
 #### 🎓 Education
 - **M.S. Computer Science and Information Science**, Alcorn State University
+- **B.S. Computer Networking and Information Technology**, Alcorn State University
 
 <!--
 #### 📌 Featured Projects
@@ -26,9 +27,11 @@ I am a software engineer that builds data-driven, automated solutions for small 
 
 #### 🤝 Let's Connect
 - **LinkedIn:** [therichardwalker](https://www.linkedin.com/in/therichardwalker)
+  
+<!--
 - **X:** [@richardwalked](https://x.com/richardwalked)
 - **YouTube (coding videos):** [@richwalkjr](https://www.youtube.com/@richwalkjr)
-
+-->
 *Open to freelance projects and full-time opportunities.*
   
 <!--

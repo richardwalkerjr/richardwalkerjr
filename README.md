@@ -6,7 +6,7 @@ I am a software engineer that builds data-driven, automated solutions for small 
 
 #### 🛠️ What I Build
 - **AI automation:** workflows that replace manual, repetitive tasks
-- **APIs:** FastAPI/Django backends that connect tools and systems
+- **APIs:** backends that connect tools and systems
 - **Web scraping pipelines:** reliable data collection from messy sources
 - **Data enrichment:** turning raw lists into usable, structured records
 

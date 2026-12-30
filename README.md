@@ -1,22 +1,23 @@
 # Richard Walker Jr.
 
-### ML/AI Engineer | M.S Computer Science | Secret Clearance | Army Veteran
+### ML/AI Engineer | M.S. Computer Science | Secret Clearance | Army Veteran
 
-I am a ML/AI engineer that builds data-driven, automated solutions for small and mid-sized businesses. My work helps teams reduce manual effort, cut costs, and make better use of their data.
+An ML/AI engineer that builds data-driven, automated solutions for small and mid-sized businesses. My work helps teams reduce manual effort, cut costs, and make better use of their data.
 
 #### 🛠️ What I Build
-- **AI automation:** workflows that replace manual, repetitive tasks
+- **Automation:** workflows that replace manual, repetitive tasks
+- **AI systems:** RAG pipelines and AI agents that work with business data
 - **APIs:** backends that connect tools and systems
-- **Web scraping pipelines:** reliable data collection from messy sources
-- **Data enrichment:** turning raw lists into usable, structured records
+- **Data enrichment:** turning raw data into usable, structured records
 
 #### 💻 Tech Stack
 - **Language:** Python
 - **Frameworks:** Django, FastAPI, Flask
-- **Libraries:** BeautifulSoup
+- **Libraries:** Scikit-Learn, NumPy, Pandas, Maplotlib, Seaborn
+- **Cloud & Infrastructure:** GCP and AWS
 
 #### 🎓 Education
-- **M.S. Computer Science and Information Science**, Alcorn State University
+- **M.S. Computer and Information Science**, Alcorn State University
 - **B.S. Computer Networking and Information Technology**, Alcorn State University
 
 <!--

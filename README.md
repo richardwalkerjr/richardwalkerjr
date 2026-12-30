@@ -1,8 +1,8 @@
 # Richard Walker Jr.
 
-### AI Engineer | M.S Computer Science | Secret Clearance | Army Veteran
+### ML/AI Engineer | M.S Computer Science | Secret Clearance | Army Veteran
 
-I am a software engineer that builds data-driven, automated solutions for small and mid-sized businesses. My work helps teams reduce manual effort, cut costs, and make better use of their data.
+I am a ML/AI engineer that builds data-driven, automated solutions for small and mid-sized businesses. My work helps teams reduce manual effort, cut costs, and make better use of their data.
 
 #### 🛠️ What I Build
 - **AI automation:** workflows that replace manual, repetitive tasks
